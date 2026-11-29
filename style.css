@@ -27,3 +27,14 @@ body{display:grid;place-items:center;overflow:hidden;background:linear-gradient(
 @keyframes fl{to{transform:scale(1.12,.88) rotate(5deg)}}
 @keyframes tw{50%{transform:scale(.5) rotate(45deg);opacity:.6}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* Photo screens */
+.sp{background:var(--bg2)}
+.pwin{position:absolute;left:8px;top:8px;width:224px;height:256px;background:#fff;border:3px solid var(--pink);
+  border-radius:18px;display:grid;place-items:center;overflow:hidden}
+.pwin img{max-width:208px;max-height:240px;border-radius:10px;display:block}
+.cap{position:absolute;left:0;right:0;top:272px;margin:0;color:var(--deep);font-weight:700;font-size:22px;line-height:1;
+  white-space:nowrap;text-shadow:2px 2px 0 var(--lav)}
+.dots{position:absolute;left:0;right:0;bottom:6px;display:flex;justify-content:center;gap:6px;pointer-events:none;z-index:2}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--lav)}
+.dots i.on{background:var(--deep)}
