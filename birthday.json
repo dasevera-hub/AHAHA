@@ -1,0 +1,14 @@
+{
+  "name": "Robert",
+  "opening": { "line1": "Happy Birthday,", "line2": "Robert!" },
+  "message": { "text": "Happy Birthday, Robert! 🎂" },
+  "colors": {
+    "bg": "#FFF5E6",
+    "bg2": "#EFE6FF",
+    "pink": "#FF9EC7",
+    "lav": "#CDB8F2",
+    "text": "#5B3A99",
+    "deep": "#E0457B",
+    "yel": "#FFD166"
+  }
+}

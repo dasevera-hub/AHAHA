@@ -1,0 +1,29 @@
+:root{--bg:#FFF5E6;--bg2:#EFE6FF;--pink:#FF9EC7;--lav:#CDB8F2;--text:#5B3A99;--deep:#E0457B;--yel:#FFD166;--s:1}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:grid;place-items:center;overflow:hidden;background:linear-gradient(160deg,#F6E9FF,#FFE4F0);
+  font-family:'Fredoka','Baloo 2','Trebuchet MS',system-ui,sans-serif}
+.stage{width:calc(240px*var(--s));height:calc(320px*var(--s))}
+/* Design reference: exactly 240x320 (the TFT), scaled up with --s */
+.card{width:240px;height:320px;position:relative;overflow:hidden;border-radius:16px;cursor:pointer;
+  transform:scale(var(--s));transform-origin:top left;box-shadow:0 8px 30px rgba(91,58,153,.25)}
+.screen{position:absolute;inset:0;opacity:0;transition:opacity .6s;text-align:center;pointer-events:none}
+.screen.on{opacity:1}
+.s1{background:var(--bg)}
+.s2{background:var(--bg2)}
+.panel{position:absolute;inset:10px;background:#fff;border:3px solid var(--pink);border-radius:20px}
+.l1,.l2{position:absolute;left:0;right:0;white-space:nowrap;line-height:1;text-shadow:2px 2px 0 var(--lav)}
+.l1{color:var(--text);font-weight:500;font-size:26px}
+.l2{color:var(--deep);font-weight:700;font-size:52px}
+.s1 .l1{top:18px}.s1 .l2{top:50px}
+.s2 .l1{top:152px}.s2 .l2{top:186px;font-size:42px}
+.cake{position:absolute;left:30px;bottom:4px;width:180px;height:165px;animation:bob 3s ease-in-out infinite}
+.pk{fill:var(--pink)}.lv{fill:var(--lav)}.lavd{fill:#B9A0EA}.wh{fill:#fff}.yl{fill:var(--yel)}.dp{fill:var(--deep)}
+.flame{fill:#FFB347;transform-box:fill-box;transform-origin:50% 100%;animation:fl .4s ease-in-out infinite alternate}
+.d{position:absolute;height:auto;aspect-ratio:1;animation:bob 3s ease-in-out infinite}
+.d.b{aspect-ratio:50/90}
+.tw{animation:tw 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@keyframes fl{to{transform:scale(1.12,.88) rotate(5deg)}}
+@keyframes tw{50%{transform:scale(.5) rotate(45deg);opacity:.6}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
