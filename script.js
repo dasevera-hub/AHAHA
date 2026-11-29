@@ -3,9 +3,9 @@
     opening: { line1: "Happy Birthday,", line2: "Robert!" },
     message: { text: "Happy Birthday, Robert! 🎂" },
     photos: [
-      { file: "photos/photo1.jpg", caption: "Make a wish!" },
-      { file: "photos/photo2.jpg", caption: "Sending you love" },
-      { file: "photos/photo3.jpg", caption: "Strike a pose!" }
+      { file: "photo1.jpg", caption: "Make a wish!" },
+      { file: "photo2.jpg", caption: "Sending you love" },
+      { file: "photo3.jpg", caption: "Strike a pose!" }
     ],
     colors: {}
   };
