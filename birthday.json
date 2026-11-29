@@ -5,7 +5,7 @@
   "photos": [
     { "file": "photo1.jpg", "caption": "Make a wish!" },
     { "file": "photo2.jpg", "caption": "Sending you love" },
-    { "file": "photo3.jpg", "caption": "Daddy Robbie" }
+    { "file": "photo3.jpg", "caption": "Strike a pose!" }
   ],
   "colors": {
     "bg": "#FFF5E6",
